@@ -4,7 +4,7 @@ import 'package:supabase_flutter/supabase_flutter.dart' hide User;
 class AuthController {
   final supabase = Supabase.instance.client;
 
-  // Register new user
+  // Register new user trial git hub commit
   Future<Map<String, dynamic>> register(
     String username,
     String password,
